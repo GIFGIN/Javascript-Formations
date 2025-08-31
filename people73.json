@@ -1,0 +1,20 @@
+[{
+  "name": "Alchimiste",
+  "age" : 30,
+  "isEmployed": true
+},
+{
+ "name": "Mystique",
+  "age" : 34,
+  "isEmployed": false
+},
+{
+ "name": "Esprit",
+  "age" : 50,
+  "isEmployed": true 
+},
+{
+  "name":"chimiste",
+  "age" : 37,
+  "isEmployed": false
+}]
